@@ -20,12 +20,12 @@
 
   **Required**
 
-  `status` ["success"|"error"]
+  `status` ["success"|"error"]  
   `data`: [Object] Custom data object depending on message
 
   **Optional**
 
-  `sender`: [string] UID of player sending the message ("server" if message from server)
+  `sender`: [string] UID of player sending the message ("server" if message from server)  
   `code`: [string] A simple string without representing the message in camel_case format
 
 ### Connected to server
